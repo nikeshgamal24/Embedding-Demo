@@ -1,0 +1,51 @@
+Renewable Energy and Climate Solutions
+
+The transition from fossil fuels to clean, renewable energy sources is one of the defining challenges and opportunities of the 21st century. Driven by the urgent need to limit climate change, costs that have plummeted dramatically, and rapidly improving technology, renewable energy is now the fastest-growing source of electricity globally.
+
+Solar Power
+
+Solar photovoltaic (PV) technology converts sunlight directly into electricity using semiconductor materials. The cost of solar power has fallen by more than 90% over the past decade, making it the cheapest form of electricity ever in human history in many regions.
+
+Utility-scale solar farms now generate gigawatts of power across the American Southwest, the Sahara, and the Australian Outback. Rooftop solar allows homes and businesses to generate their own clean electricity. Bifacial panels capture sunlight from both sides, while perovskite solar cells promise even higher efficiencies at lower costs.
+
+Concentrated Solar Power (CSP) uses mirrors to focus sunlight on a central receiver, generating heat that drives a turbine. Unlike PV, CSP can store thermal energy and generate power at night, providing dispatchable clean energy.
+
+Wind Energy
+
+Wind turbines convert the kinetic energy of moving air into electricity. Modern onshore wind turbines stand 100-150 meters tall with blade spans of 100+ meters, generating 3-5 MW each. Wind power is now one of the cheapest electricity sources in windy regions.
+
+Offshore wind is particularly powerful and consistent, with larger turbines (12-15 MW) deployed in increasingly deep waters. Floating offshore wind platforms can access resource-rich deep-water sites far from shore. The UK, Denmark, and China lead in offshore wind capacity, with massive expansion underway globally.
+
+Energy Storage and Batteries
+
+The key challenge for solar and wind — their intermittency — is being solved by rapid advances in energy storage. Lithium-ion batteries, driven by EV production scale, have seen costs fall 97% since 1991.
+
+Grid-scale battery storage systems store surplus renewable energy and dispatch it when the sun isn't shining or wind isn't blowing. Sodium-ion, iron-air, and flow batteries offer alternative chemistries suited to long-duration storage. Pumped hydropower remains the largest form of grid storage globally.
+
+Vehicle-to-grid (V2G) technology could turn millions of EV batteries into a distributed storage network, stabilizing the grid while providing value to vehicle owners.
+
+Green Hydrogen
+
+Green hydrogen, produced by using renewable electricity to split water through electrolysis, offers a path to decarbonizing industries difficult to electrify directly — steel, cement, shipping, and aviation. Hydrogen can be stored, transported, and used as a fuel or industrial feedstock.
+
+The cost of green hydrogen is falling rapidly as electrolyzer technology improves and renewable electricity becomes cheaper. Major projects in Australia, Chile, and the Middle East aim to produce and export green hydrogen at scale.
+
+Smart Grids and Demand Response
+
+Modern electricity grids are becoming smarter, using sensors, AI, and real-time data to balance supply and demand more efficiently. Smart meters enable time-of-use pricing, encouraging consumers to shift loads to times when renewable energy is abundant.
+
+Demand response programs allow utilities to reduce consumption during peak periods, avoiding the need for expensive "peaker" plants. Distributed energy resources (DERs) — rooftop solar, home batteries, smart appliances — can be aggregated into "virtual power plants" providing grid services.
+
+Climate Change and the Energy Transition
+
+Human greenhouse gas emissions, primarily from burning fossil fuels, have raised global temperatures by approximately 1.1°C above pre-industrial levels. The IPCC warns that limiting warming to 1.5°C requires halving global emissions by 2030 and reaching net zero by 2050.
+
+The energy transition is well underway. Renewables account for a growing share of global electricity generation. Electric vehicles are rapidly displacing internal combustion engines. Heat pumps are replacing gas boilers for heating. But the pace of change needs to accelerate dramatically to meet climate goals.
+
+Carbon capture and storage (CCS) technology can capture CO2 from industrial processes or directly from the air (DAC), providing negative emissions that offset residual fossil fuel use. Reforestation, rewilding, and soil carbon sequestration offer natural carbon sinks.
+
+The Economic Opportunity
+
+The energy transition represents a multi-trillion dollar economic opportunity. The IEA projects $4 trillion per year in clean energy investment will be needed by the early 2030s. Countries and companies that lead in clean energy manufacturing — solar panels, batteries, electrolyzers, wind turbines — will gain significant competitive advantages.
+
+The transition creates millions of jobs in manufacturing, installation, and maintenance of clean energy infrastructure. A just transition must ensure fossil fuel workers and communities are supported through training, economic development, and investment.
